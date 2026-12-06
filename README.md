@@ -1,4 +1,4 @@
-# Live WHOIS Lookup API
+# Live WHOIS
 
 Get fresh WHOIS data directly from the registry in real time.
 
